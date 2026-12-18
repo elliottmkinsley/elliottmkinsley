@@ -1,6 +1,6 @@
 # Chess in C
 
-[Watch my engine walkthrough](https://www.youtube.com/watch?v=c5EpBuiD3CU) · [Part two](https://www.youtube.com/watch?v=AzvSEgOATyM)
+[Play locally and run the tests](https://github.com/elliottmkinsley/Chess-in-C) · [Watch the original walkthrough](https://www.youtube.com/watch?v=c5EpBuiD3CU) · [Part two](https://www.youtube.com/watch?v=AzvSEgOATyM)
 
 I wrote my own chess rules engine in C in 2024. I started with how each piece moves, then worked through what makes a move legal. A rook might have a clear path across the board, but moving it could expose its own king to check.
 

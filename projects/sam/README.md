@@ -4,7 +4,7 @@ On one of my first tracking tests, the robot turned its head toward my iPad and 
 
 **MK3**, the four-legged robot I use today, can find a magenta target on my iPad and walk over to it. It can also balance while standing. I designed and 3D printed the body, wired the electronics and tested each version on the floor.
 
-[Try the iPad controller in practice mode](https://ekinsley2002.github.io/S.A.M-MKII-GUI/?mock=1) · [Back to my projects](../../README.md)
+[Try practice mode](https://elliottmkinsley.github.io/SAM-MK3/WebApp/?mock=1) · [Firmware, controller and gait tools](https://github.com/elliottmkinsley/SAM-MK3) · [Back to my projects](../../README.md)
 
 ## Getting a foot off the ground
 
@@ -40,7 +40,7 @@ The iPad doubles as a Bluetooth controller. I can drive with a joystick, ask S.A
 
 **Quick Search** turns in steps and looks for the target between turns. **Auto Follow** walks toward it. I also made a scripted routine called **Seek** for filming. It acts out spotting something even in an empty room.
 
-In [practice mode](https://ekinsley2002.github.io/S.A.M-MKII-GUI/?mock=1), select **Connect** and try the joystick or open the gait controls. The browser imitates the robot’s replies without simulating the physics of walking. The controller still carries the older MKII name.
+In [practice mode](https://elliottmkinsley.github.io/SAM-MK3/WebApp/?mock=1), select **Connect** and try the joystick or open the gait controls. The browser imitates the robot’s replies without simulating the physics of walking.
 
 ## Getting it to stand still
 

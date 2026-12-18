@@ -14,7 +14,9 @@ With my third build, I can draw a foot path, turn it into servo angles and test 
 
 One of the trickiest parts of following a magenta target was getting the robot to stop. As it got close, the target filled the camera frame and then appeared to shrink.
 
-**[How I fixed it](projects/sam/README.md)** · [Try the controller without hardware](https://ekinsley2002.github.io/S.A.M-MKII-GUI/?mock=1)
+**[How I fixed it](projects/sam/README.md)** · [Try the controller without hardware](https://elliottmkinsley.github.io/SAM-MK3/WebApp/?mock=1)
+
+[Firmware, gait tools and controller source](https://github.com/elliottmkinsley/SAM-MK3)
 
 <br clear="right">
 
@@ -36,8 +38,8 @@ I use fictional examples to explain the lab workflows without sharing source cod
 
 ## Personal and student projects
 
-- **[Chess in C](projects/chess/README.md)** · I wrote the rules engine by hand and gave it a threaded Python interface. [Watch the walkthrough](https://www.youtube.com/watch?v=c5EpBuiD3CU)
-- **[Todo Desktop](projects/todo/README.md)** · How I keep a laptop that’s been offline from overwriting a newer note on my phone.
-- **[Spin That Wheel](projects/trivia/README.md)** · A trivia game for friends with 77,199 questions. [Play a round](https://elliottmkinsley.github.io/Spin-That-Wheel/)
-- **[ATLAS 119](https://ekinsley2002.github.io/ATLAS-119/)** · Explore nearby stars in a browser using data I prepared with Python.
+- **[Chess in C](https://github.com/elliottmkinsley/Chess-in-C)** · I wrote the original rules engine by hand and gave it a threaded Python interface. [How the board talks to the engine](projects/chess/README.md)
+- **[Todo Desktop](https://github.com/elliottmkinsley/Todo-Desktop)** · The offline edition of my task, note and diagram editor. [How I handled sync in the original app](projects/todo/README.md)
+- **[Spin That Wheel](https://github.com/elliottmkinsley/Spin-That-Wheel)** · A trivia game for friends with [77,199 questions](projects/trivia/README.md). [Play a round](https://elliottmkinsley.github.io/Spin-That-Wheel/)
+- **[ATLAS 119](https://github.com/elliottmkinsley/ATLAS-119)** · A 3D star map built with Python and WebGL. [Fly between stars](https://elliottmkinsley.github.io/ATLAS-119/)
 - **[Networking and forecasting](projects/coursework/README.md)** · A multi-client chat server in C and a campus energy model for my capstone.

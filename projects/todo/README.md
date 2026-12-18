@@ -1,5 +1,7 @@
 # Todo Desktop
 
+**[Run the standalone offline edition](https://github.com/elliottmkinsley/Todo-Desktop)**. It includes the task list, notes, diagram editor and local backups. The sync work below describes the original app.
+
 I built a task list that I can keep using when I lose my connection. A task can turn into a longer note, and when an idea gets too tangled for a list, I can sketch it out on a diagram canvas.
 
 I use the web app day to day. The same React and TypeScript interface runs in Electron on Windows and macOS and as an installable web app on my iPhone.
